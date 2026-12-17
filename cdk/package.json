@@ -12,8 +12,8 @@
   },
   "devDependencies": {
     "@types/jest": "^30",
-    "@types/node": "^26.6.11",
-    "aws-cdk": "2.1149.0",
+    "@types/node": "^26.6.12",
+    "aws-cdk": "2.1150.0",
     "jest": "^30",
     "ts-jest": "^29",
     "ts-node": "^10.9.2",
@@ -21,9 +21,9 @@
   },
   "dependencies": {
     "@types/js-yaml": "^4.0.9",
-    "aws-cdk-lib": "^2.278.0",
+    "aws-cdk-lib": "^2.279.0",
     "cdk-nag": "^3.1.0",
     "constructs": "^10.8.1",
-    "js-yaml": "^5.5.1"
+    "js-yaml": "^5.6.0"
   }
 }
